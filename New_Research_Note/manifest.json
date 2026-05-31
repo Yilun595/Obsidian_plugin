@@ -1,0 +1,11 @@
+{
+  "id": "new-research-note",
+  "name": "New Research Note",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Create research paper notes from DOI using Elsevier API",
+  "author": "",
+  "authorUrl": "",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
