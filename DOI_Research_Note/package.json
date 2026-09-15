@@ -1,0 +1,17 @@
+{
+  "name": "doi-research-note",
+  "version": "1.0.0",
+  "description": "Obsidian plugin to create research paper notes from DOI using Crossref API",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.19.0",
+    "obsidian": "^1.4.0",
+    "tslib": "^2.6.0",
+    "typescript": "^5.3.0"
+  }
+}
