@@ -1,0 +1,57 @@
+﻿You are building today's journal digest note from data that has already been fetched.
+Do not run any commands, fetch any URLs, or use tools other than writing the one file
+below -- everything you need is inline here.
+
+RESEARCH TOPICS:
+urban green space
+urban climate
+outdoor thermal comfort
+urban health
+urban mobility
+thermal physiology
+
+
+CANDIDATE PAPERS (JSON -- each has title, authors, journal, published, doi, doi_url, link, abstract):
+[
+  {
+    "title": "Incentive-based policy for tree protection: A United States national review",
+    "authors": "Aline OTS. Kuzma, Andrew K. Koeser, Gail Hansen, Laura A. Warner, Lara A. Roman, Mysha Clarke, Mary G. Lusk",
+    "doi": "10.1016/j.ufug.2026.129624",
+    "doi_url": "https://doi.org/10.1016/j.ufug.2026.129624",
+    "journal": "ScienceDirect Publication: Urban Forestry & Urban Greening",
+    "published": "October 2026",
+    "link": "https://www.sciencedirect.com/science/article/pii/S161886672600364X?dgcid=rss_sd_all",
+    "abstract": "Publication date: October 2026 Source: Urban Forestry & Urban Greening, Volume 124 Author(s): Aline OTS. Kuzma, Andrew K. Koeser, Gail Hansen, Laura A. Warner, Lara A. Roman, Mysha Clarke, Mary G. Lusk"
+  },
+  {
+    "title": "Islands in a sea of stone: Distinct microbial soil communities in Tilia tree pits compared to paved soils",
+    "authors": "Sjoerd Gremmen, Panji Cahya Mawarda, Tisja Meijers, Jorinde Nuytinck, Michael Stech",
+    "doi": "10.1016/j.ufug.2026.129603",
+    "doi_url": "https://doi.org/10.1016/j.ufug.2026.129603",
+    "journal": "ScienceDirect Publication: Urban Forestry & Urban Greening",
+    "published": "October 2026",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1618866726003432?dgcid=rss_sd_all",
+    "abstract": "Publication date: October 2026 Source: Urban Forestry & Urban Greening, Volume 124 Author(s): Sjoerd Gremmen, Panji Cahya Mawarda, Tisja Meijers, Jorinde Nuytinck, Michael Stech"
+  }
+]
+
+TASK:
+1. Select up to 5 papers that best match the research topics, judging by both title
+   and abstract. Prioritise Nature Sustainability / Nature Communications on ties.
+   Fewer than 5 genuinely-relevant papers is fine -- never include an irrelevant one
+   just to reach 5. If none are relevant, do not create a file; just say so.
+2. Render this exact Markdown -- no other headings, no preamble, no closing note, no
+   weather, no emoji, nothing beyond what's shown:
+
+# Journal Digest â€” 2026-09-16
+
+- [ ] **{title}**
+  - *{journal}* Â· {published}
+  - {authors}
+  - {doi_url, or link if doi_url is empty}
+
+(repeat the item block for each selected paper, separated by one blank line)
+
+3. Save the result to exactly this path (overwrite if it already exists):
+   C:\git\My-Vault\Research\Paper-digest\journal-digest-2026-09-16.md
+4. Reply with the saved path and how many papers were included.

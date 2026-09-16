@@ -1,0 +1,51 @@
+[2026-09-16 10:56:44] ===== Run started =====
+python.exe : [INFO] Fetching: https://rss.sciencedirect.com/publication/science/01692046
+At C:\Git\Obsidian_plugin\Daily_paper_list\run_digest.ps1:25 char:15
++ ... apersJson = & $python (Join-Path $PSScriptRoot "fetch_papers.py") 2>> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([INFO] Fetching...cience/01692046:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[INFO]   -> 18 recent paper(s)
+[INFO]   Batch DOI resolve via CrossRef (ISSN 0169-2046, 18 papers)
+[INFO]     -> resolved 17/18 DOIs
+[INFO] Fetching: https://rss.sciencedirect.com/publication/science/03601323
+[INFO]   -> 100 recent paper(s)
+[INFO]   Batch DOI resolve via CrossRef (ISSN 0360-1323, 100 papers)
+[INFO]     -> resolved 76/100 DOIs
+[INFO] Fetching: https://www.nature.com/natsustain.rss
+[INFO]   -> 0 recent paper(s)
+[INFO] Fetching: https://www.nature.com/ncomms.rss
+[INFO]   -> 0 recent paper(s)
+[INFO] Fetching: https://rss.sciencedirect.com/publication/science/16188667
+[INFO]   -> 100 recent paper(s)
+[INFO]   Batch DOI resolve via CrossRef (ISSN 1618-8667, 100 papers)
+[INFO]     -> resolved 98/100 DOIs
+[INFO] Seen-list: pruned 0 old entries, added 0 new, total now 510
+[2026-09-16 10:57:53] No new candidate papers today. Skipping (no note created).
+[2026-09-16 10:59:17] ===== Run started =====
+python.exe : [INFO] Fetching: https://rss.sciencedirect.com/publication/science/01692046
+At C:\Git\Obsidian_plugin\Daily_paper_list\run_digest.ps1:25 char:15
++ ... apersJson = & $python (Join-Path $PSScriptRoot "fetch_papers.py") 2>> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([INFO] Fetching...cience/01692046:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[INFO]   -> 18 recent paper(s)
+[INFO]   Batch DOI resolve via CrossRef (ISSN 0169-2046, 18 papers)
+[INFO]     -> resolved 17/18 DOIs
+[INFO] Fetching: https://rss.sciencedirect.com/publication/science/03601323
+[INFO]   -> 100 recent paper(s)
+[INFO]   Batch DOI resolve via CrossRef (ISSN 0360-1323, 100 papers)
+[INFO]     -> resolved 75/100 DOIs
+[INFO] Fetching: https://www.nature.com/natsustain.rss
+[INFO]   -> 0 recent paper(s)
+[INFO] Fetching: https://www.nature.com/ncomms.rss
+[INFO]   -> 0 recent paper(s)
+[INFO] Fetching: https://rss.sciencedirect.com/publication/science/16188667
+[INFO]   -> 100 recent paper(s)
+[INFO]   Batch DOI resolve via CrossRef (ISSN 1618-8667, 100 papers)
+[INFO]     -> resolved 98/100 DOIs
+[INFO] Seen-list: pruned 0 old entries, added 2 new, total now 510
+Saved to `C:\git\My-Vault\Research\Paper-digest\journal-digest-2026-09-16.md` with 2 papers included (both urban forestry/green space related; the only two candidates provided).
+[2026-09-16 11:00:29] ===== Run finished (exit 0) =====
